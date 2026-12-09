@@ -29,22 +29,22 @@
 
   {{ASCII_ART}}
   
-  <text x="30" y="490" class="highlight">  physicist@strasbourg</text>
+  <text x="30" y="490" class="highlight">  physicist@caen</text>
   <text x="30" y="505" class="text">  -------------------</text>
   
   <text x="210" y="430" fill="yellow">  Beta + Delta electrons</text>
   <text x="210" y="450" fill="yellow">  tracks in air</text>
 
-  <text x="430" y="60" class="text"><tspan class="highlight">Role:</tspan> ..................... Computational Physicist (MSc)</text>
+  <text x="430" y="60" class="text"><tspan class="highlight">Role:</tspan> ................................. Medical Physicist</text>
   <text x="430" y="75" class="text"><tspan class="highlight">Education:</tspan> ........... MSc in Radiation &amp; Medical Imaging</text>
   <text x="430" y="90" class="text"><tspan class="highlight">Background:</tspan> ......................... Fundamental Physics</text>
-  <text x="430" y="105" class="text"><tspan class="highlight">Status:</tspan> ................... Looking for PhD opportunities</text>
+  <text x="430" y="105" class="text"><tspan class="highlight">Status:</tspan> .................................... Pursuing PhD</text>
 
   <text x="430" y="155" class="text">. About_Me ──────────────────────────────────────────────</text>
-  <text x="430" y="170" class="text"><tspan class="highlight">Languages.Code:</tspan> ............. Python (main), C++, FORTRAN</text>
+  <text x="430" y="170" class="text"><tspan class="highlight">Languages.Code:</tspan> ................ Python (main), C++, Rust</text>
   <text x="430" y="185" class="text"><tspan class="highlight">Languages.Human:</tspan> ...... French (native), English (fluent)</text>
-  <text x="430" y="200" class="text"><tspan class="highlight">Current.Task:</tspan> ......... Air Ionization Chamber Simulation</text>
-  <text x="430" y="215" class="text"><tspan class="highlight">Tools.Sim:</tspan> ........... GEANT4 &amp; Custom Python Monte Carlo</text>
+  <text x="430" y="200" class="text"><tspan class="highlight">Current.Task:</tspan> ...... Studying and simulating FLASH effect</text>
+  <text x="430" y="215" class="text"><tspan class="highlight">Tools.Sim:</tspan> .......... GATE-10 &amp; Custom Python Monte Carlo</text>
   <text x="430" y="230" class="text"><tspan class="highlight">Fuel:</tspan> ............................................ Coffee</text>
   
   <text x="430" y="285" class="text">. Hobbies ───────────────────────────────────────────────</text>
