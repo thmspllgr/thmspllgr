@@ -58,7 +58,7 @@ def get_github_stats():
         "{{REPOS}}": str(public_repos),
         "{{STARS}}": str(total_stars),
         "{{COMMITS}}": "more than 1",
-        "{{EMAIL}}": "thomas.pellegrin@etu.unistra.fr"
+        "{{EMAIL}}": "pellegrin@lpccaen.in2p3.fr"
     }
 
 def main():
